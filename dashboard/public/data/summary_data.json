@@ -6,10 +6,10 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 377.0086111111111,
       "Garbage Cart Maintenance": 978.6819444444444,
-      "Graffiti Removal Request": 14.892083333333332,
-      "Pothole in Street Complaint": 588.9663888888889,
-      "Rodent Baiting/Rat Complaint": 166.03833333333333,
-      "Tree Emergency": 20.579166666666666
+      "Graffiti Removal Request": 14.889583333333334,
+      "Pothole in Street Complaint": 588.8948611111111,
+      "Rodent Baiting/Rat Complaint": 166.09125,
+      "Tree Emergency": 20.684583333333336
     }
   },
   {
@@ -17,10 +17,10 @@
     "hardship_index": 20.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 353.6455555555556,
-      "Garbage Cart Maintenance": 813.3048611111111,
-      "Graffiti Removal Request": 19.320833333333333,
-      "Pothole in Street Complaint": 121.3125,
+      "Abandoned Vehicle Complaint": 353.7655555555556,
+      "Garbage Cart Maintenance": 813.5727777777778,
+      "Graffiti Removal Request": 19.344583333333333,
+      "Pothole in Street Complaint": 121.49777777777777,
       "Rodent Baiting/Rat Complaint": 138.21472222222224,
       "Tree Emergency": 18.52166666666667
     }
@@ -31,10 +31,10 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 185.48791666666665,
-      "Garbage Cart Maintenance": 869.0594444444445,
+      "Garbage Cart Maintenance": 878.2158333333333,
       "Graffiti Removal Request": 0.0038888888888888888,
-      "Pothole in Street Complaint": 192.33625,
-      "Rodent Baiting/Rat Complaint": 93.54388888888889,
+      "Pothole in Street Complaint": 192.30583333333334,
+      "Rodent Baiting/Rat Complaint": 93.61222222222223,
       "Tree Emergency": 26.891805555555557
     }
   },
@@ -43,10 +43,10 @@
     "hardship_index": 24.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 192.85069444444446,
-      "Garbage Cart Maintenance": 851.0926388888889,
-      "Graffiti Removal Request": 14.016944444444444,
-      "Pothole in Street Complaint": 194.5861111111111,
+      "Abandoned Vehicle Complaint": 192.74305555555554,
+      "Garbage Cart Maintenance": 854.9893055555556,
+      "Graffiti Removal Request": 14.017222222222221,
+      "Pothole in Street Complaint": 195.05194444444444,
       "Rodent Baiting/Rat Complaint": 118.64041666666667,
       "Tree Emergency": 69.91333333333333
     }
@@ -56,12 +56,12 @@
     "hardship_index": 26.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 178.5288888888889,
+      "Abandoned Vehicle Complaint": 178.58805555555554,
       "Garbage Cart Maintenance": 814.9773611111111,
       "Graffiti Removal Request": 17.155555555555555,
       "Pothole in Street Complaint": 305.73027777777776,
       "Rodent Baiting/Rat Complaint": 90.25055555555555,
-      "Tree Emergency": 71.40055555555556
+      "Tree Emergency": 71.41388888888889
     }
   },
   {
@@ -69,13 +69,13 @@
     "hardship_index": 28.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 138.16250000000002,
+      "Abandoned Vehicle Complaint": 138.15555555555557,
       "Aircraft Noise Complaint": 0.0002777777777777778,
-      "Garbage Cart Maintenance": 984.4461111111111,
-      "Graffiti Removal Request": 10.053333333333333,
-      "Pothole in Street Complaint": 526.6119444444445,
+      "Garbage Cart Maintenance": 984.9422222222222,
+      "Graffiti Removal Request": 10.076527777777777,
+      "Pothole in Street Complaint": 530.8219444444444,
       "Rodent Baiting/Rat Complaint": 113.03819444444444,
-      "Tree Emergency": 72.54444444444445
+      "Tree Emergency": 72.60208333333334
     }
   },
   {
@@ -84,9 +84,9 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 137.36,
-      "Garbage Cart Maintenance": 854.7177777777778,
-      "Graffiti Removal Request": 13.740833333333333,
-      "Pothole in Street Complaint": 263.24694444444447,
+      "Garbage Cart Maintenance": 856.3763888888889,
+      "Graffiti Removal Request": 13.755138888888888,
+      "Pothole in Street Complaint": 264.00333333333333,
       "Rodent Baiting/Rat Complaint": 167.05208333333331,
       "Tree Emergency": 54.149166666666666
     }
@@ -96,12 +96,12 @@
     "hardship_index": 32.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 113.43375,
-      "Garbage Cart Maintenance": 807.5755555555555,
+      "Abandoned Vehicle Complaint": 113.8151388888889,
+      "Garbage Cart Maintenance": 809.86,
       "Graffiti Removal Request": 14.970416666666667,
       "Pothole in Street Complaint": 290.5752777777778,
       "Rodent Baiting/Rat Complaint": 119.34972222222223,
-      "Tree Emergency": 28.329583333333332
+      "Tree Emergency": 28.345277777777778
     }
   },
   {
@@ -110,10 +110,10 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 280.93375000000003,
-      "Garbage Cart Maintenance": 791.3941666666667,
+      "Garbage Cart Maintenance": 792.2955555555556,
       "Graffiti Removal Request": 0.003611111111111111,
       "Pothole in Street Complaint": 98.49319444444444,
-      "Rodent Baiting/Rat Complaint": 93.8236111111111,
+      "Rodent Baiting/Rat Complaint": 93.80722222222222,
       "Tree Emergency": 56.434444444444445
     }
   },
@@ -124,11 +124,11 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 282.56444444444446,
       "Aircraft Noise Complaint": 0.0,
-      "Garbage Cart Maintenance": 787.2977777777778,
-      "Graffiti Removal Request": 17.09777777777778,
-      "Pothole in Street Complaint": 185.50944444444445,
+      "Garbage Cart Maintenance": 787.5077777777778,
+      "Graffiti Removal Request": 17.326944444444443,
+      "Pothole in Street Complaint": 187.295,
       "Rodent Baiting/Rat Complaint": 119.70666666666666,
-      "Tree Emergency": 51.75763888888889
+      "Tree Emergency": 51.780833333333334
     }
   },
   {
@@ -136,13 +136,13 @@
     "hardship_index": 38.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 333.9243055555556,
+      "Abandoned Vehicle Complaint": 334.12944444444446,
       "Aircraft Noise Complaint": 0.0,
-      "Garbage Cart Maintenance": 811.6991666666667,
+      "Garbage Cart Maintenance": 811.9911111111111,
       "Graffiti Removal Request": 0.002777777777777778,
       "Pothole in Street Complaint": 119.77638888888889,
       "Rodent Baiting/Rat Complaint": 75.37541666666667,
-      "Tree Emergency": 30.916666666666668
+      "Tree Emergency": 31.078194444444442
     }
   },
   {
@@ -163,12 +163,12 @@
     "hardship_index": 40.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 317.03041666666667,
-      "Garbage Cart Maintenance": 861.6804166666666,
-      "Graffiti Removal Request": 11.783888888888889,
-      "Pothole in Street Complaint": 332.56694444444446,
+      "Abandoned Vehicle Complaint": 319.2051388888889,
+      "Garbage Cart Maintenance": 862.3819444444445,
+      "Graffiti Removal Request": 11.803194444444443,
+      "Pothole in Street Complaint": 335.23055555555555,
       "Rodent Baiting/Rat Complaint": 71.05472222222222,
-      "Tree Emergency": 51.87444444444444
+      "Tree Emergency": 51.70152777777778
     }
   },
   {
@@ -176,12 +176,12 @@
     "hardship_index": 42.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 323.1488888888889,
-      "Garbage Cart Maintenance": 721.1847222222223,
+      "Abandoned Vehicle Complaint": 313.99194444444447,
+      "Garbage Cart Maintenance": 721.8622222222223,
       "Graffiti Removal Request": 17.305555555555557,
-      "Pothole in Street Complaint": 118.38194444444444,
+      "Pothole in Street Complaint": 118.25402777777778,
       "Rodent Baiting/Rat Complaint": 96.42583333333333,
-      "Tree Emergency": 49.22388888888889
+      "Tree Emergency": 49.245555555555555
     }
   },
   {
@@ -189,9 +189,9 @@
     "hardship_index": 44.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 215.85027777777776,
-      "Garbage Cart Maintenance": 928.6844444444445,
-      "Graffiti Removal Request": 16.585,
+      "Abandoned Vehicle Complaint": 215.83027777777778,
+      "Garbage Cart Maintenance": 929.7961111111111,
+      "Graffiti Removal Request": 16.639444444444443,
       "Pothole in Street Complaint": 290.5838888888889,
       "Rodent Baiting/Rat Complaint": 119.33694444444444,
       "Tree Emergency": 66.52638888888889
@@ -204,10 +204,10 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 145.0113888888889,
       "Aircraft Noise Complaint": 0.0002777777777777778,
-      "Garbage Cart Maintenance": 742.6122222222223,
+      "Garbage Cart Maintenance": 743.0309722222223,
       "Graffiti Removal Request": 13.55888888888889,
       "Pothole in Street Complaint": 351.07208333333335,
-      "Rodent Baiting/Rat Complaint": 117.84666666666666,
+      "Rodent Baiting/Rat Complaint": 118.05138888888888,
       "Tree Emergency": 62.71805555555556
     }
   },
@@ -216,9 +216,9 @@
     "hardship_index": 48.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 276.3258333333333,
-      "Garbage Cart Maintenance": 786.3783333333333,
-      "Graffiti Removal Request": 12.042222222222222,
+      "Abandoned Vehicle Complaint": 277.56111111111113,
+      "Garbage Cart Maintenance": 787.1077777777778,
+      "Graffiti Removal Request": 11.956944444444444,
       "Pothole in Street Complaint": 1057.677222222222,
       "Rodent Baiting/Rat Complaint": 97.18513888888889,
       "Tree Emergency": 23.663611111111113
@@ -230,10 +230,10 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 383.7738888888889,
-      "Garbage Cart Maintenance": 836.9483333333333,
-      "Graffiti Removal Request": 8.098333333333333,
+      "Garbage Cart Maintenance": 838.9336111111111,
+      "Graffiti Removal Request": 8.93513888888889,
       "Pothole in Street Complaint": 622.7927777777778,
-      "Rodent Baiting/Rat Complaint": 110.27472222222222,
+      "Rodent Baiting/Rat Complaint": 110.42180555555555,
       "Tree Emergency": 29.619166666666665
     }
   },
@@ -242,12 +242,12 @@
     "hardship_index": 52.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 306.89944444444444,
-      "Garbage Cart Maintenance": 837.3090277777778,
+      "Abandoned Vehicle Complaint": 305.8461111111111,
+      "Garbage Cart Maintenance": 837.8522222222223,
       "Graffiti Removal Request": 0.003611111111111111,
-      "Pothole in Street Complaint": 828.4683333333334,
-      "Rodent Baiting/Rat Complaint": 138.7525,
-      "Tree Emergency": 26.301111111111112
+      "Pothole in Street Complaint": 828.8193055555555,
+      "Rodent Baiting/Rat Complaint": 138.97791666666666,
+      "Tree Emergency": 26.49
     }
   },
   {
@@ -256,9 +256,9 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 216.55680555555557,
-      "Garbage Cart Maintenance": 837.5202777777778,
+      "Garbage Cart Maintenance": 838.7161111111111,
       "Graffiti Removal Request": 0.0038888888888888888,
-      "Pothole in Street Complaint": 552.0897222222222,
+      "Pothole in Street Complaint": 551.7941666666667,
       "Rodent Baiting/Rat Complaint": 118.98083333333334,
       "Tree Emergency": 24.309722222222224
     }
@@ -268,13 +268,13 @@
     "hardship_index": 56.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 270.1308333333333,
+      "Abandoned Vehicle Complaint": 270.11541666666665,
       "Aircraft Noise Complaint": 0.0001388888888888889,
-      "Garbage Cart Maintenance": 829.8804166666666,
+      "Garbage Cart Maintenance": 830.2452777777778,
       "Graffiti Removal Request": 0.005277777777777778,
-      "Pothole in Street Complaint": 574.0477777777778,
+      "Pothole in Street Complaint": 573.7475,
       "Rodent Baiting/Rat Complaint": 96.86416666666666,
-      "Tree Emergency": 20.375833333333333
+      "Tree Emergency": 20.400277777777777
     }
   },
   {
@@ -282,12 +282,12 @@
     "hardship_index": 58.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 350.6013888888889,
-      "Garbage Cart Maintenance": 742.4788888888888,
-      "Graffiti Removal Request": 3.7230555555555553,
+      "Abandoned Vehicle Complaint": 350.59583333333336,
+      "Garbage Cart Maintenance": 742.5455555555556,
+      "Graffiti Removal Request": 3.6643055555555555,
       "Pothole in Street Complaint": 690.7922222222222,
       "Rodent Baiting/Rat Complaint": 91.01722222222222,
-      "Tree Emergency": 28.329027777777778
+      "Tree Emergency": 28.464166666666667
     }
   },
   {
@@ -296,7 +296,7 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 146.96708333333333,
-      "Garbage Cart Maintenance": 873.0627777777777,
+      "Garbage Cart Maintenance": 878.6191666666666,
       "Graffiti Removal Request": 0.003611111111111111,
       "Pothole in Street Complaint": 143.89638888888888,
       "Rodent Baiting/Rat Complaint": 73.83458333333334,
@@ -308,11 +308,11 @@
     "hardship_index": 60.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 233.5511111111111,
-      "Garbage Cart Maintenance": 740.6622222222222,
+      "Abandoned Vehicle Complaint": 233.66527777777776,
+      "Garbage Cart Maintenance": 743.4719444444445,
       "Graffiti Removal Request": 3.015277777777778,
-      "Pothole in Street Complaint": 612.53,
-      "Rodent Baiting/Rat Complaint": 138.7686111111111,
+      "Pothole in Street Complaint": 614.8175,
+      "Rodent Baiting/Rat Complaint": 138.89472222222224,
       "Tree Emergency": 23.67388888888889
     }
   },
@@ -322,11 +322,11 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 216.88361111111112,
-      "Garbage Cart Maintenance": 860.0498611111111,
+      "Garbage Cart Maintenance": 860.0652777777777,
       "Graffiti Removal Request": 2.8022222222222224,
       "Pothole in Street Complaint": 528.35875,
-      "Rodent Baiting/Rat Complaint": 142.86777777777777,
-      "Tree Emergency": 34.91833333333334
+      "Rodent Baiting/Rat Complaint": 142.87527777777777,
+      "Tree Emergency": 35.162222222222226
     }
   },
   {
@@ -334,11 +334,11 @@
     "hardship_index": 64.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 375.7294444444444,
-      "Garbage Cart Maintenance": 901.0963888888889,
-      "Graffiti Removal Request": 15.251666666666665,
-      "Pothole in Street Complaint": 577.5963888888889,
-      "Rodent Baiting/Rat Complaint": 120.05694444444444,
+      "Abandoned Vehicle Complaint": 375.2754166666666,
+      "Garbage Cart Maintenance": 901.4913888888889,
+      "Graffiti Removal Request": 15.207222222222223,
+      "Pothole in Street Complaint": 579.75,
+      "Rodent Baiting/Rat Complaint": 120.19277777777778,
       "Tree Emergency": 27.184166666666666
     }
   },
@@ -347,11 +347,11 @@
     "hardship_index": 66.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 346.2704166666666,
+      "Abandoned Vehicle Complaint": 345.7758333333333,
       "Garbage Cart Maintenance": 923.1497222222222,
       "Graffiti Removal Request": 0.003611111111111111,
       "Pothole in Street Complaint": 643.2790277777777,
-      "Rodent Baiting/Rat Complaint": 114.73513888888888,
+      "Rodent Baiting/Rat Complaint": 115.04138888888889,
       "Tree Emergency": 23.966666666666665
     }
   },
@@ -362,8 +362,8 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 402.69180555555556,
       "Garbage Cart Maintenance": 766.8555555555556,
-      "Graffiti Removal Request": 8.784166666666666,
-      "Pothole in Street Complaint": 120.75944444444444,
+      "Graffiti Removal Request": 8.87138888888889,
+      "Pothole in Street Complaint": 121.15625,
       "Rodent Baiting/Rat Complaint": 47.91166666666667,
       "Tree Emergency": 14.79
     }
@@ -373,10 +373,10 @@
     "hardship_index": 70.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 230.52083333333334,
-      "Garbage Cart Maintenance": 932.8847222222222,
-      "Graffiti Removal Request": 15.164444444444445,
-      "Pothole in Street Complaint": 500.5047222222222,
+      "Abandoned Vehicle Complaint": 230.63930555555555,
+      "Garbage Cart Maintenance": 933.5908333333333,
+      "Graffiti Removal Request": 15.137777777777778,
+      "Pothole in Street Complaint": 500.54305555555555,
       "Rodent Baiting/Rat Complaint": 118.59083333333334,
       "Tree Emergency": 24.733333333333334
     }
@@ -387,8 +387,8 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 202.58138888888888,
-      "Garbage Cart Maintenance": 836.4572222222222,
-      "Graffiti Removal Request": 1.5463888888888888,
+      "Garbage Cart Maintenance": 836.7647222222222,
+      "Graffiti Removal Request": 1.4968055555555555,
       "Pothole in Street Complaint": 433.8475,
       "Rodent Baiting/Rat Complaint": 137.59194444444444,
       "Tree Emergency": 23.22375
@@ -399,11 +399,11 @@
     "hardship_index": 74.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 141.22722222222222,
-      "Garbage Cart Maintenance": 787.3208333333333,
+      "Abandoned Vehicle Complaint": 141.41250000000002,
+      "Garbage Cart Maintenance": 789.2318055555555,
       "Graffiti Removal Request": 0.5293055555555556,
       "Pothole in Street Complaint": 834.0686111111111,
-      "Rodent Baiting/Rat Complaint": 92.41180555555556,
+      "Rodent Baiting/Rat Complaint": 92.47583333333333,
       "Tree Emergency": 24.941805555555554
     }
   },
@@ -412,13 +412,13 @@
     "hardship_index": 76.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 333.6963888888889,
+      "Abandoned Vehicle Complaint": 333.6511111111111,
       "Aircraft Noise Complaint": 0.0002777777777777778,
-      "Garbage Cart Maintenance": 818.1969444444444,
-      "Graffiti Removal Request": 2.0591666666666666,
+      "Garbage Cart Maintenance": 825.3225,
+      "Graffiti Removal Request": 2.066111111111111,
       "Pothole in Street Complaint": 568.0329166666667,
-      "Rodent Baiting/Rat Complaint": 135.50555555555556,
-      "Tree Emergency": 20.660833333333336
+      "Rodent Baiting/Rat Complaint": 135.54777777777778,
+      "Tree Emergency": 20.679444444444446
     }
   },
   {
@@ -428,11 +428,11 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 301.9322222222222,
       "Aircraft Noise Complaint": 0.0,
-      "Garbage Cart Maintenance": 882.8043055555556,
+      "Garbage Cart Maintenance": 883.9188888888889,
       "Graffiti Removal Request": 0.004166666666666667,
       "Pothole in Street Complaint": 420.4291666666667,
-      "Rodent Baiting/Rat Complaint": 122.37097222222222,
-      "Tree Emergency": 21.15277777777778
+      "Rodent Baiting/Rat Complaint": 122.9113888888889,
+      "Tree Emergency": 21.16111111111111
     }
   },
   {
@@ -441,11 +441,11 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 215.33749999999998,
-      "Garbage Cart Maintenance": 935.9863888888889,
-      "Graffiti Removal Request": 9.53138888888889,
-      "Pothole in Street Complaint": 179.8876388888889,
+      "Garbage Cart Maintenance": 936.0005555555556,
+      "Graffiti Removal Request": 8.183194444444444,
+      "Pothole in Street Complaint": 182.7875,
       "Rodent Baiting/Rat Complaint": 73.58569444444444,
-      "Tree Emergency": 29.208333333333332
+      "Tree Emergency": 29.488888888888887
     }
   },
   {
@@ -456,9 +456,9 @@
       "Abandoned Vehicle Complaint": 310.53499999999997,
       "Garbage Cart Maintenance": 1076.466111111111,
       "Graffiti Removal Request": 0.0044444444444444444,
-      "Pothole in Street Complaint": 167.98611111111111,
+      "Pothole in Street Complaint": 168.91,
       "Rodent Baiting/Rat Complaint": 121.60847222222222,
-      "Tree Emergency": 24.626666666666665
+      "Tree Emergency": 24.69013888888889
     }
   },
   {
@@ -466,13 +466,13 @@
     "hardship_index": 82.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 382.5283333333333,
+      "Abandoned Vehicle Complaint": 382.6869444444444,
       "Aircraft Noise Complaint": 0.0,
       "Garbage Cart Maintenance": 834.9677777777778,
-      "Graffiti Removal Request": 15.167222222222222,
-      "Pothole in Street Complaint": 552.9233333333334,
+      "Graffiti Removal Request": 15.116388888888888,
+      "Pothole in Street Complaint": 553.0319444444444,
       "Rodent Baiting/Rat Complaint": 108.97222222222223,
-      "Tree Emergency": 26.059722222222224
+      "Tree Emergency": 26.175833333333333
     }
   },
   {
@@ -480,12 +480,12 @@
     "hardship_index": 84.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 67.52083333333333,
+      "Abandoned Vehicle Complaint": 66.31069444444444,
       "Garbage Cart Maintenance": 735.0286111111111,
-      "Graffiti Removal Request": 9.330555555555556,
+      "Graffiti Removal Request": 9.400416666666667,
       "Pothole in Street Complaint": 72.28555555555556,
       "Rodent Baiting/Rat Complaint": 52.007777777777775,
-      "Tree Emergency": 22.356944444444444
+      "Tree Emergency": 22.85194444444444
     }
   },
   {
@@ -493,7 +493,7 @@
     "hardship_index": 86.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 482.2208333333333,
+      "Abandoned Vehicle Complaint": 480.88125,
       "Garbage Cart Maintenance": 978.8405555555555,
       "Graffiti Removal Request": 18.091944444444444,
       "Pothole in Street Complaint": 140.88805555555555,
@@ -508,10 +508,10 @@
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 503.7213888888889,
       "Garbage Cart Maintenance": 1029.7818055555554,
-      "Graffiti Removal Request": 15.347777777777777,
+      "Graffiti Removal Request": 15.289444444444445,
       "Pothole in Street Complaint": 262.5566666666667,
-      "Rodent Baiting/Rat Complaint": 164.81083333333333,
-      "Tree Emergency": 17.23236111111111
+      "Rodent Baiting/Rat Complaint": 164.81972222222223,
+      "Tree Emergency": 17.270833333333332
     }
   },
   {
@@ -519,11 +519,11 @@
     "hardship_index": 90.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 375.4622222222222,
-      "Garbage Cart Maintenance": 856.9206944444445,
-      "Graffiti Removal Request": 15.559166666666666,
+      "Abandoned Vehicle Complaint": 375.6990277777778,
+      "Garbage Cart Maintenance": 859.3425,
+      "Graffiti Removal Request": 15.526944444444444,
       "Pothole in Street Complaint": 467.7836111111111,
-      "Rodent Baiting/Rat Complaint": 115.38097222222223,
+      "Rodent Baiting/Rat Complaint": 115.44611111111111,
       "Tree Emergency": 23.104999999999997
     }
   },
@@ -532,11 +532,11 @@
     "hardship_index": 92.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 634.2327777777778,
+      "Abandoned Vehicle Complaint": 634.3956944444444,
       "Garbage Cart Maintenance": 1137.81875,
       "Graffiti Removal Request": 10.039583333333333,
-      "Pothole in Street Complaint": 210.81555555555556,
-      "Rodent Baiting/Rat Complaint": 94.2925,
+      "Pothole in Street Complaint": 212.98486111111112,
+      "Rodent Baiting/Rat Complaint": 94.5225,
       "Tree Emergency": 22.974583333333335
     }
   },
@@ -545,11 +545,11 @@
     "hardship_index": 94.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 287.3641666666667,
-      "Garbage Cart Maintenance": 998.6952777777777,
-      "Graffiti Removal Request": 5.737638888888889,
-      "Pothole in Street Complaint": 140.70694444444445,
-      "Rodent Baiting/Rat Complaint": 142.485,
+      "Abandoned Vehicle Complaint": 290.1847222222222,
+      "Garbage Cart Maintenance": 999.9068055555556,
+      "Graffiti Removal Request": 5.298333333333333,
+      "Pothole in Street Complaint": 141.66194444444446,
+      "Rodent Baiting/Rat Complaint": 142.99652777777777,
       "Tree Emergency": 42.138333333333335
     }
   },
@@ -558,11 +558,11 @@
     "hardship_index": 96.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 419.0686111111111,
+      "Abandoned Vehicle Complaint": 417.78819444444446,
       "Garbage Cart Maintenance": 785.1966666666667,
       "Graffiti Removal Request": 16.065833333333334,
-      "Pothole in Street Complaint": 189.06055555555557,
-      "Rodent Baiting/Rat Complaint": 102.04833333333333,
+      "Pothole in Street Complaint": 189.26083333333332,
+      "Rodent Baiting/Rat Complaint": 102.27263888888888,
       "Tree Emergency": 19.477777777777778
     }
   },
@@ -575,7 +575,7 @@
       "Garbage Cart Maintenance": 1031.4729166666666,
       "Graffiti Removal Request": 12.659444444444444,
       "Pothole in Street Complaint": 234.31319444444443,
-      "Rodent Baiting/Rat Complaint": 117.28402777777778,
+      "Rodent Baiting/Rat Complaint": 117.54777777777778,
       "Tree Emergency": 26.347916666666666
     }
   },
@@ -584,10 +584,10 @@
     "hardship_index": 10.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 162.56805555555556,
+      "Abandoned Vehicle Complaint": 161.8275,
       "Garbage Cart Maintenance": 1005.8775,
       "Graffiti Removal Request": 0.0038888888888888888,
-      "Pothole in Street Complaint": 311.4533333333334,
+      "Pothole in Street Complaint": 312.8747222222222,
       "Rodent Baiting/Rat Complaint": 137.79972222222221,
       "Tree Emergency": 44.81472222222222
     }
@@ -597,12 +597,12 @@
     "hardship_index": 0.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 336.4816666666667,
-      "Garbage Cart Maintenance": 960.7527777777777,
+      "Abandoned Vehicle Complaint": 336.40291666666667,
+      "Garbage Cart Maintenance": 965.8044444444445,
       "Graffiti Removal Request": 0.004722222222222222,
-      "Pothole in Street Complaint": 177.99583333333334,
+      "Pothole in Street Complaint": 181.34027777777777,
       "Rodent Baiting/Rat Complaint": 93.2875,
-      "Tree Emergency": 28.641666666666666
+      "Tree Emergency": 28.694166666666668
     }
   },
   {
@@ -613,10 +613,10 @@
       "Abandoned Vehicle Complaint": 364.3331944444444,
       "Aircraft Noise Complaint": 0.0,
       "Garbage Cart Maintenance": 768.9875,
-      "Graffiti Removal Request": 0.0031944444444444446,
+      "Graffiti Removal Request": 0.0030555555555555557,
       "Pothole in Street Complaint": 77.29138888888889,
       "Rodent Baiting/Rat Complaint": 93.44666666666667,
-      "Tree Emergency": 48.16486111111111
+      "Tree Emergency": 48.34402777777778
     }
   },
   {
@@ -625,11 +625,11 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 305.80555555555554,
-      "Garbage Cart Maintenance": 767.6773611111112,
+      "Garbage Cart Maintenance": 775.566111111111,
       "Graffiti Removal Request": 11.724722222222223,
       "Pothole in Street Complaint": 97.36055555555555,
       "Rodent Baiting/Rat Complaint": 75.15416666666667,
-      "Tree Emergency": 25.904722222222222
+      "Tree Emergency": 25.976111111111113
     }
   },
   {
@@ -637,12 +637,12 @@
     "hardship_index": 16.0,
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
-      "Abandoned Vehicle Complaint": 209.375,
-      "Garbage Cart Maintenance": 736.9388888888889,
-      "Graffiti Removal Request": 0.0038888888888888888,
+      "Abandoned Vehicle Complaint": 210.8072222222222,
+      "Garbage Cart Maintenance": 737.0218055555556,
+      "Graffiti Removal Request": 0.06625,
       "Pothole in Street Complaint": 82.23597222222222,
       "Rodent Baiting/Rat Complaint": 99.53541666666666,
-      "Tree Emergency": 36.25333333333333
+      "Tree Emergency": 37.17138888888889
     }
   },
   {
@@ -651,11 +651,11 @@
     "services": {
       "311 INFORMATION ONLY CALL": 0.0,
       "Abandoned Vehicle Complaint": 302.2063888888889,
-      "Garbage Cart Maintenance": 794.3322222222222,
-      "Graffiti Removal Request": 18.503888888888888,
-      "Pothole in Street Complaint": 105.00638888888889,
-      "Rodent Baiting/Rat Complaint": 111.28861111111111,
-      "Tree Emergency": 29.810694444444444
+      "Garbage Cart Maintenance": 798.5369444444445,
+      "Graffiti Removal Request": 18.594583333333333,
+      "Pothole in Street Complaint": 104.98277777777778,
+      "Rodent Baiting/Rat Complaint": 111.4011111111111,
+      "Tree Emergency": 29.968055555555555
     }
   }
 ]
